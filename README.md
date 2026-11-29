@@ -40,12 +40,12 @@
 
 | Project | What it is |
 | --- | --- |
-| **[Realtor Poster Generator](https://github.com/xudaniel/realtor-poster-generator)** · **[Try the editor →](https://xudaniel.github.io/realtor-poster-generator/)** | Turn validated property data into branded PNG, PDF and social posters (sample listing is fictional). |
 | **[webMethods BPMS Academy](https://github.com/xudaniel/webmethods-bpms-academy)** · [v3.0.1](https://github.com/xudaniel/webmethods-bpms-academy/releases/tag/v3.0.1) | A free English + Chinese course and cited knowledge base for IBM webMethods BPMS, from a 10-minute intro to a hands-on lab and controls for banks and insurers. A personal project by the webMethods BPM product lead; not an official IBM product. |
 | **[ZEN / GoRules](https://github.com/xudaniel/zen-Gorules)** · **[🛸 Play Alien Immigration →](https://xudaniel.github.io/zen-Gorules/)** | A Rust business rules engine (fork of [gorules/zen](https://github.com/gorules/zen)), with a game where you stamp passports and see the rule behind every verdict. |
 | **[AI News Agent](https://github.com/xudaniel/ai-news-agent)** | A daily Chinese AI and tech digest with source links, deduplication and publication checks (customized fork of [nickzren/ai-news-agent](https://github.com/nickzren/ai-news-agent)). |
 | **[Remote Mac KeepAwake](https://github.com/xudaniel/remote-mac-keepawake)** | macOS keep-awake with signed heartbeats, offline delivery and a status dashboard. |
 | **[CodexBar](https://github.com/xudaniel/CodexBar)** | A macOS menu bar app for AI usage and limits (fork of [steipete/CodexBar](https://github.com/steipete/CodexBar)). |
+| **[Realtor Poster Generator](https://github.com/xudaniel/realtor-poster-generator)** · **[Try the editor →](https://xudaniel.github.io/realtor-poster-generator/)** | Turn validated property data into branded PNG, PDF and social posters (sample listing is fictional). |
 
 ## What I focus on
 
