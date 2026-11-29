@@ -27,11 +27,11 @@
 <p><a href="https://xudaniel.github.io/minicplex/python/"><strong>在线学 →</strong></a></p>
 </td>
 <td width="33%" valign="top">
-<h3>🧭 命理风水</h3>
-<p>探索传统历法与命盘，查看透明的计算规则。</p>
-<a href="https://xudaniel.github.io/mingli-fengshui/"><img src="https://github.com/xudaniel/mingli-fengshui/raw/main/public/og-image.png" width="220" alt="命理风水应用预览"></a>
-<p><sub>中英双语 · 本地计算。</sub></p>
-<p><a href="https://xudaniel.github.io/mingli-fengshui/"><strong>在线体验 →</strong></a></p>
+<h3>🛸 外星人入境办</h3>
+<p>去地球第一个外星人入境窗口值班，看看每个决定背后的业务规则。</p>
+<a href="https://xudaniel.github.io/zen-Gorules/?lang=zh"><img src="assets/alien-immigration-preview.png" width="220" alt="外星人入境办小游戏"></a>
+<p><sub>基于 ZEN 规则引擎（Rust）· <a href="https://github.com/xudaniel/zen-Gorules">派生自 gorules/zen</a></sub></p>
+<p><a href="https://xudaniel.github.io/zen-Gorules/?lang=zh"><strong>开始值班 →</strong></a></p>
 </td>
 </tr>
 </table>
@@ -41,10 +41,10 @@
 | 项目 | 简介 |
 | --- | --- |
 | **[webMethods BPMS 学院](https://github.com/xudaniel/webmethods-bpms-academy)** · [v3.0.1](https://github.com/xudaniel/webmethods-bpms-academy/releases/tag/v3.0.1) | 免费的 IBM webMethods BPMS 中英双语课程和有出处的知识库，从 10 分钟入门到动手实验，还有面向银行和保险的合规控制。由 webMethods BPM 产品负责人个人制作，不是 IBM 官方产品。 |
-| **[ZEN / GoRules](https://github.com/xudaniel/zen-Gorules)** · **[🛸 去外星人入境办值个班 →](https://xudaniel.github.io/zen-Gorules/?lang=zh)** | 基于 Rust 的业务规则引擎（派生自 [gorules/zen](https://github.com/gorules/zen)），附一个小游戏：给护照盖章，看每个决定背后的规则。 |
 | **[AI News Agent](https://github.com/xudaniel/ai-news-agent)** | 中文 AI 与科技日报，保留来源链接，自动去重并做发布检查（基于 [nickzren/ai-news-agent](https://github.com/nickzren/ai-news-agent) 定制）。 |
 | **[Remote Mac KeepAwake](https://github.com/xudaniel/remote-mac-keepawake)** | macOS 防休眠工具，带签名心跳、离线投递和状态面板。 |
 | **[CodexBar](https://github.com/xudaniel/CodexBar)** | 查看 AI 用量和额度的 macOS 菜单栏应用（派生自 [steipete/CodexBar](https://github.com/steipete/CodexBar)）。 |
+| **[命理风水](https://github.com/xudaniel/mingli-fengshui)** · **[在线体验 →](https://xudaniel.github.io/mingli-fengshui/)** | 中英双语、本地计算的中国传统历法与命盘应用，规则透明，可离线使用。 |
 | **[房源海报生成器](https://github.com/xudaniel/realtor-poster-generator)** · **[体验编辑器 →](https://xudaniel.github.io/realtor-poster-generator/)** | 把校验过的房源数据生成带品牌样式的 PNG、PDF 和社交媒体海报（示例房源为虚构）。 |
 
 ## 关注领域

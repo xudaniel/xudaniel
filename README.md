@@ -27,11 +27,11 @@
 <p><a href="https://xudaniel.github.io/minicplex/python/en/"><strong>Learn online →</strong></a></p>
 </td>
 <td width="33%" valign="top">
-<h3>🧭 Mingli Fengshui</h3>
-<p>Explore traditional calendars and birth charts with transparent rules.</p>
-<a href="https://xudaniel.github.io/mingli-fengshui/"><img src="https://github.com/xudaniel/mingli-fengshui/raw/main/public/og-image.png" width="220" alt="Mingli Fengshui application preview"></a>
-<p><sub>Bilingual · Local computation.</sub></p>
-<p><a href="https://xudaniel.github.io/mingli-fengshui/"><strong>Try the app →</strong></a></p>
+<h3>🛸 Alien Immigration</h3>
+<p>Staff Earth's first alien immigration desk and see the business rule behind every verdict.</p>
+<a href="https://xudaniel.github.io/zen-Gorules/"><img src="assets/alien-immigration-preview.png" width="220" alt="Earth Entry: the alien immigration desk game"></a>
+<p><sub>Built on the ZEN rules engine (Rust) · <a href="https://github.com/xudaniel/zen-Gorules">fork of gorules/zen</a></sub></p>
+<p><a href="https://xudaniel.github.io/zen-Gorules/"><strong>Play the game →</strong></a></p>
 </td>
 </tr>
 </table>
@@ -41,10 +41,10 @@
 | Project | What it is |
 | --- | --- |
 | **[webMethods BPMS Academy](https://github.com/xudaniel/webmethods-bpms-academy)** · [v3.0.1](https://github.com/xudaniel/webmethods-bpms-academy/releases/tag/v3.0.1) | A free English + Chinese course and cited knowledge base for IBM webMethods BPMS, from a 10-minute intro to a hands-on lab and controls for banks and insurers. A personal project by the webMethods BPM product lead; not an official IBM product. |
-| **[ZEN / GoRules](https://github.com/xudaniel/zen-Gorules)** · **[🛸 Play Alien Immigration →](https://xudaniel.github.io/zen-Gorules/)** | A Rust business rules engine (fork of [gorules/zen](https://github.com/gorules/zen)), with a game where you stamp passports and see the rule behind every verdict. |
 | **[AI News Agent](https://github.com/xudaniel/ai-news-agent)** | A daily Chinese AI and tech digest with source links, deduplication and publication checks (customized fork of [nickzren/ai-news-agent](https://github.com/nickzren/ai-news-agent)). |
 | **[Remote Mac KeepAwake](https://github.com/xudaniel/remote-mac-keepawake)** | macOS keep-awake with signed heartbeats, offline delivery and a status dashboard. |
 | **[CodexBar](https://github.com/xudaniel/CodexBar)** | A macOS menu bar app for AI usage and limits (fork of [steipete/CodexBar](https://github.com/steipete/CodexBar)). |
+| **[Mingli Fengshui](https://github.com/xudaniel/mingli-fengshui)** · **[Try the app →](https://xudaniel.github.io/mingli-fengshui/)** | A bilingual, local-first app for traditional Chinese calendars and birth charts, with transparent rules and offline support. |
 | **[Realtor Poster Generator](https://github.com/xudaniel/realtor-poster-generator)** · **[Try the editor →](https://xudaniel.github.io/realtor-poster-generator/)** | Turn validated property data into branded PNG, PDF and social posters (sample listing is fictional). |
 
 ## What I focus on
