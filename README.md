@@ -4,7 +4,7 @@
 
 **I turn complex AI and automation into useful, trustworthy products—and build working software to prove it.**
 
-**Tech Lead, IBM webMethods BPM** · Toronto. I also cover business rules and IBM Cloud Pak for Business Automation (CP4BA) as one of its product managers. I build local-first tools and bilingual products with clear rules and privacy boundaries.
+**Product Lead, IBM webMethods BPM** · Toronto. I also cover business rules and IBM Cloud Pak for Business Automation (CP4BA) as one of its product managers. I build local-first tools and bilingual products with clear rules and privacy boundaries.
 
 [![Email](https://img.shields.io/badge/Email-xu.daniel%40ibm.com-0F62FE?logo=maildotru&logoColor=white)](mailto:xu.daniel@ibm.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel_Xu-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielxuvision/) [![New Vision Investment](https://img.shields.io/badge/New_Vision_Investment-sz--newvision.com-111827)](https://sz-newvision.com)
 
@@ -40,7 +40,7 @@
 
 | Project | What it is |
 | --- | --- |
-| **[webMethods BPMS Academy](https://github.com/xudaniel/webmethods-bpms-academy)** · [v3.0.1](https://github.com/xudaniel/webmethods-bpms-academy/releases/tag/v3.0.1) | A free English + Chinese course and cited knowledge base for IBM webMethods BPMS, from a 10-minute intro to a hands-on lab and controls for banks and insurers. A personal project by the webMethods BPM tech lead; not an official IBM product. |
+| **[webMethods BPMS Academy](https://github.com/xudaniel/webmethods-bpms-academy)** · [v3.0.1](https://github.com/xudaniel/webmethods-bpms-academy/releases/tag/v3.0.1) | A free English + Chinese course and cited knowledge base for IBM webMethods BPMS, from a 10-minute intro to a hands-on lab and controls for banks and insurers. A personal project by the webMethods BPM product lead; not an official IBM product. |
 | **[ZEN / GoRules](https://github.com/xudaniel/zen-Gorules)** · **[🛸 Play Alien Immigration →](https://xudaniel.github.io/zen-Gorules/)** | A Rust business rules engine (fork of [gorules/zen](https://github.com/gorules/zen)), with a game where you stamp passports and see the rule behind every verdict. |
 | **[AI News Agent](https://github.com/xudaniel/ai-news-agent)** | A daily Chinese AI and tech digest with source links, deduplication and publication checks (customized fork of [nickzren/ai-news-agent](https://github.com/nickzren/ai-news-agent)). |
 | **[Remote Mac KeepAwake](https://github.com/xudaniel/remote-mac-keepawake)** | macOS keep-awake with signed heartbeats, offline delivery and a status dashboard. |

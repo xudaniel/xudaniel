@@ -4,7 +4,7 @@
 
 **我将复杂的 AI 与自动化能力转化为实用、可信赖的产品，并通过交付软件验证想法。**
 
-**IBM webMethods BPM 技术负责人（Tech Lead）** · 多伦多。同时作为产品经理之一，负责业务规则（business rules）和 IBM Cloud Pak for Business Automation（CP4BA）。开发优先在本地运行的工具与双语产品，注重透明规则和隐私边界。
+**IBM webMethods BPM 产品负责人（Product Lead）** · 多伦多。同时作为产品经理之一，负责业务规则（business rules）和 IBM Cloud Pak for Business Automation（CP4BA）。开发优先在本地运行的工具与双语产品，注重透明规则和隐私边界。
 
 邮箱 [xu.daniel@ibm.com](mailto:xu.daniel@ibm.com) · [LinkedIn](https://www.linkedin.com/in/danielxuvision/) · [New Vision Investment · sz-newvision.com](https://sz-newvision.com)
 
@@ -40,7 +40,7 @@
 
 | 项目 | 简介 |
 | --- | --- |
-| **[webMethods BPMS 学院](https://github.com/xudaniel/webmethods-bpms-academy)** · [v3.0.1](https://github.com/xudaniel/webmethods-bpms-academy/releases/tag/v3.0.1) | 免费的 IBM webMethods BPMS 中英双语课程和有出处的知识库，从 10 分钟入门到动手实验，还有面向银行和保险的合规控制。由 webMethods BPM 技术负责人个人制作，不是 IBM 官方产品。 |
+| **[webMethods BPMS 学院](https://github.com/xudaniel/webmethods-bpms-academy)** · [v3.0.1](https://github.com/xudaniel/webmethods-bpms-academy/releases/tag/v3.0.1) | 免费的 IBM webMethods BPMS 中英双语课程和有出处的知识库，从 10 分钟入门到动手实验，还有面向银行和保险的合规控制。由 webMethods BPM 产品负责人个人制作，不是 IBM 官方产品。 |
 | **[ZEN / GoRules](https://github.com/xudaniel/zen-Gorules)** · **[🛸 去外星人入境办值个班 →](https://xudaniel.github.io/zen-Gorules/?lang=zh)** | 基于 Rust 的业务规则引擎（派生自 [gorules/zen](https://github.com/gorules/zen)），附一个小游戏：给护照盖章，看每个决定背后的规则。 |
 | **[AI News Agent](https://github.com/xudaniel/ai-news-agent)** | 中文 AI 与科技日报，保留来源链接，自动去重并做发布检查（基于 [nickzren/ai-news-agent](https://github.com/nickzren/ai-news-agent) 定制）。 |
 | **[Remote Mac KeepAwake](https://github.com/xudaniel/remote-mac-keepawake)** | macOS 防休眠工具，带签名心跳、离线投递和状态面板。 |
