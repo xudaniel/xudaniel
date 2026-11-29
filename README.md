@@ -20,11 +20,11 @@
 <p><a href="https://xudaniel.github.io/webmethods-bpms-academy/"><strong>Open the course →</strong></a></p>
 </td>
 <td width="33%" valign="top">
-<h3>🏡 Realtor Poster</h3>
-<p>Turn property details into a ready-to-share poster.</p>
-<a href="https://xudaniel.github.io/realtor-poster-generator/"><img src="https://raw.githubusercontent.com/xudaniel/realtor-poster-generator/main/outputs/sample-poster.png" width="140" alt="Fictional property poster preview"></a>
-<p><sub>Fictional listing and contact details.</sub></p>
-<p><a href="https://xudaniel.github.io/realtor-poster-generator/"><strong>Try the editor →</strong></a></p>
+<h3>🧮 minicplex</h3>
+<p>A tiny LP / MIP solver built from scratch. Watch every pivot, cut and branch.</p>
+<a href="https://github.com/xudaniel/minicplex"><img src="https://raw.githubusercontent.com/xudaniel/minicplex/main/docs/assets/social-preview.png" width="220" alt="minicplex: a tiny, readable LP / MIP solver"></a>
+<p><sub>C++17 · Java · Python · 47 lessons</sub></p>
+<p><a href="https://xudaniel.github.io/minicplex/python/en/"><strong>Learn online →</strong></a></p>
 </td>
 <td width="33%" valign="top">
 <h3>🧭 Mingli Fengshui</h3>
@@ -40,6 +40,7 @@
 
 | Project | What it is |
 | --- | --- |
+| **[Realtor Poster Generator](https://github.com/xudaniel/realtor-poster-generator)** · **[Try the editor →](https://xudaniel.github.io/realtor-poster-generator/)** | Turn validated property data into branded PNG, PDF and social posters (sample listing is fictional). |
 | **[webMethods BPMS Academy](https://github.com/xudaniel/webmethods-bpms-academy)** · [v3.0.1](https://github.com/xudaniel/webmethods-bpms-academy/releases/tag/v3.0.1) | A free English + Chinese course and cited knowledge base for IBM webMethods BPMS, from a 10-minute intro to a hands-on lab and controls for banks and insurers. A personal project by the webMethods BPM product lead; not an official IBM product. |
 | **[ZEN / GoRules](https://github.com/xudaniel/zen-Gorules)** · **[🛸 Play Alien Immigration →](https://xudaniel.github.io/zen-Gorules/)** | A Rust business rules engine (fork of [gorules/zen](https://github.com/gorules/zen)), with a game where you stamp passports and see the rule behind every verdict. |
 | **[AI News Agent](https://github.com/xudaniel/ai-news-agent)** | A daily Chinese AI and tech digest with source links, deduplication and publication checks (customized fork of [nickzren/ai-news-agent](https://github.com/nickzren/ai-news-agent)). |
