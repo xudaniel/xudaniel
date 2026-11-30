@@ -8,6 +8,8 @@
 
 邮箱 [xu.daniel@ibm.com](mailto:xu.daniel@ibm.com) · [LinkedIn](https://www.linkedin.com/in/danielxuvision/) · [New Vision Investment · sz-newvision.com](https://sz-newvision.com)
 
+> **个人账号，仅代表个人观点。** 本主页的项目是我以个人身份进行的研究，与 IBM 及 IBM 的任何竞争对手均无隶属关系，未经其赞助、审阅或认可，未使用任何公司的内部或保密资料；本主页任何内容均不构成投资建议。完整声明见[免责声明](DISCLAIMER.md#中文)。
+
 ## 🎬 先体验三个作品
 
 <table>

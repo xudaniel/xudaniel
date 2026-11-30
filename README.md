@@ -8,6 +8,8 @@
 
 [![Email](https://img.shields.io/badge/Email-xu.daniel%40ibm.com-0F62FE?logo=maildotru&logoColor=white)](mailto:xu.daniel@ibm.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel_Xu-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielxuvision/) [![New Vision Investment](https://img.shields.io/badge/New_Vision_Investment-sz--newvision.com-111827)](https://sz-newvision.com)
 
+> **Personal account — views are my own.** The projects on this profile are personal research, created in my individual capacity. They are not affiliated with, sponsored, reviewed or endorsed by IBM or any IBM competitor, use no internal or confidential company information, and nothing here is investment advice. See the full [Disclaimer](DISCLAIMER.md).
+
 ## 🎬 Try three things I build
 
 <table>
