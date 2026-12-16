@@ -64,4 +64,4 @@ My product career includes leadership work at **IBM**, **Tencent** and **Electio
 
 Start with a real user problem, then turn strategy into working products. Keep users in control of their information. Prefer explainable logic and honest limitations over false precision, and pair fast execution with documentation, testing and clear boundaries.
 
-**Building something at the intersection of technology, product and capital? Email [xu.daniel@ibm.com](mailto:xu.daniel@ibm.com) or [connect on LinkedIn](https://www.linkedin.com/in/danielxuvision/).**
+**Building something at the intersection of technology and product? Email [xu.daniel@ibm.com](mailto:xu.daniel@ibm.com) or [connect on LinkedIn](https://www.linkedin.com/in/danielxuvision/).**
