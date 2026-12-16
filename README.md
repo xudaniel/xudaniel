@@ -6,7 +6,7 @@
 
 **Product Lead, IBM webMethods BPM** · Toronto. I also cover business rules and IBM Cloud Pak for Business Automation (CP4BA) as one of its product managers. I build local-first tools and bilingual products with clear rules and privacy boundaries.
 
-[![Email](https://img.shields.io/badge/Email-xu.daniel%40ibm.com-0F62FE?logo=maildotru&logoColor=white)](mailto:xu.daniel@ibm.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel_Xu-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielxuvision/) [![New Vision Investment](https://img.shields.io/badge/New_Vision_Investment-sz--newvision.com-111827)](https://sz-newvision.com)
+[![Email](https://img.shields.io/badge/Email-xu.daniel%40ibm.com-0F62FE?logo=maildotru&logoColor=white)](mailto:xu.daniel@ibm.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel_Xu-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielxuvision/)
 
 > **Personal account — views are my own.** The projects on this profile are personal research, created in my individual capacity. They are not affiliated with, sponsored, reviewed or endorsed by IBM or any IBM competitor, use no internal or confidential company information, and nothing here is investment advice. See the full [Disclaimer](DISCLAIMER.md).
 
@@ -54,13 +54,11 @@
 - Trustworthy AI and enterprise workflow, automation and decision systems
 - Local-first, privacy-first and bilingual software
 - Product strategy, user experience and digital transformation
-- Technology investing and long-term venture building
+- Long-term venture building
 
 ## Background
 
 My product career includes leadership work at **IBM**, **Tencent** and **Elections Ontario**. The common thread is turning complex capabilities into clear product direction, usable experiences and measurable business value.
-
-My investment experience includes **Amber Equities** and **[Pinetree Capital](https://www.pinetreecapital.com/)**. I also serve as a General Partner with **[New Billionaires Capital](https://nbclub.ca/)** and **[New Vision Investment](https://www.linkedin.com/company/new-vision-investment)**, and a Limited Partner in several United States technology funds.
 
 ## How I work
 
