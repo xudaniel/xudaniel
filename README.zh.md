@@ -6,7 +6,7 @@
 
 **IBM webMethods BPM 产品负责人（Product Lead）** · 多伦多。同时作为产品经理之一，负责业务规则（business rules）和 IBM Cloud Pak for Business Automation（CP4BA）。开发优先在本地运行的工具与双语产品，注重透明规则和隐私边界。
 
-邮箱 [xu.daniel@ibm.com](mailto:xu.daniel@ibm.com) · [LinkedIn](https://www.linkedin.com/in/danielxuvision/)
+[LinkedIn](https://www.linkedin.com/in/danielxuvision/)
 
 > **个人账号，仅代表个人观点。** 本主页的项目是我以个人身份进行的研究，与 IBM 及 IBM 的任何竞争对手均无隶属关系，未经其赞助、审阅或认可，未使用任何公司的内部或保密资料；本主页任何内容均不构成投资建议。完整声明见[免责声明](DISCLAIMER.md#中文)。
 
@@ -42,7 +42,7 @@
 
 | 项目 | 简介 |
 | --- | --- |
-| **[webMethods BPMS 学院](https://github.com/xudaniel/webmethods-bpms-academy)** · [v3.0.1](https://github.com/xudaniel/webmethods-bpms-academy/releases/tag/v3.0.1) | 免费的 IBM webMethods BPMS 中英双语课程和有出处的知识库，从 10 分钟入门到动手实验，还有面向银行和保险的合规控制。由 webMethods BPM 产品负责人个人制作，不是 IBM 官方产品。 |
+| **[webMethods BPMS 学院](https://github.com/xudaniel/webmethods-bpms-academy)** · [最新版本](https://github.com/xudaniel/webmethods-bpms-academy/releases/latest) | 免费的 IBM webMethods BPMS 中英双语课程和有出处的知识库，从 10 分钟入门到动手实验，还有面向银行和保险的合规控制。由 webMethods BPM 产品负责人个人制作，不是 IBM 官方产品。 |
 | **[AI News Agent](https://github.com/xudaniel/ai-news-agent)** | 中文 AI 与科技日报，保留来源链接，自动去重并做发布检查（基于 [nickzren/ai-news-agent](https://github.com/nickzren/ai-news-agent) 定制）。 |
 | **[Remote Mac KeepAwake](https://github.com/xudaniel/remote-mac-keepawake)** | macOS 防休眠工具，带签名心跳、离线投递和状态面板。 |
 | **[CodexBar](https://github.com/xudaniel/CodexBar)** | 查看 AI 用量和额度的 macOS 菜单栏应用（派生自 [steipete/CodexBar](https://github.com/steipete/CodexBar)）。 |
@@ -64,4 +64,4 @@
 
 从真实的用户问题出发，把战略变成能用的产品。让用户掌握自己信息的控制权。坚持可解释的逻辑，如实说明局限，在快速执行的同时做好文档、测试和边界定义。
 
-**如果你正在科技与产品的交汇处做事，欢迎发邮件到 [xu.daniel@ibm.com](mailto:xu.daniel@ibm.com) 或[通过 LinkedIn 联系我](https://www.linkedin.com/in/danielxuvision/)。**
+**如果你正在科技与产品的交汇处做事，欢迎[通过 LinkedIn 联系我](https://www.linkedin.com/in/danielxuvision/)。**

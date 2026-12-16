@@ -6,7 +6,7 @@
 
 **Product Lead, IBM webMethods BPM** · Toronto. I also cover business rules and IBM Cloud Pak for Business Automation (CP4BA) as one of its product managers. I build local-first tools and bilingual products with clear rules and privacy boundaries.
 
-[![Email](https://img.shields.io/badge/Email-xu.daniel%40ibm.com-0F62FE?logo=maildotru&logoColor=white)](mailto:xu.daniel@ibm.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel_Xu-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielxuvision/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel_Xu-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielxuvision/)
 
 > **Personal account — views are my own.** The projects on this profile are personal research, created in my individual capacity. They are not affiliated with, sponsored, reviewed or endorsed by IBM or any IBM competitor, use no internal or confidential company information, and nothing here is investment advice. See the full [Disclaimer](DISCLAIMER.md).
 
@@ -42,7 +42,7 @@
 
 | Project | What it is |
 | --- | --- |
-| **[webMethods BPMS Academy](https://github.com/xudaniel/webmethods-bpms-academy)** · [v3.0.1](https://github.com/xudaniel/webmethods-bpms-academy/releases/tag/v3.0.1) | A free English + Chinese course and cited knowledge base for IBM webMethods BPMS, from a 10-minute intro to a hands-on lab and controls for banks and insurers. A personal project by the webMethods BPM product lead; not an official IBM product. |
+| **[webMethods BPMS Academy](https://github.com/xudaniel/webmethods-bpms-academy)** · [Latest release](https://github.com/xudaniel/webmethods-bpms-academy/releases/latest) | A free English + Chinese course and cited knowledge base for IBM webMethods BPMS, from a 10-minute intro to a hands-on lab and controls for banks and insurers. A personal project by the webMethods BPM product lead; not an official IBM product. |
 | **[AI News Agent](https://github.com/xudaniel/ai-news-agent)** | A daily Chinese AI and tech digest with source links, deduplication and publication checks (customized fork of [nickzren/ai-news-agent](https://github.com/nickzren/ai-news-agent)). |
 | **[Remote Mac KeepAwake](https://github.com/xudaniel/remote-mac-keepawake)** | macOS keep-awake with signed heartbeats, offline delivery and a status dashboard. |
 | **[CodexBar](https://github.com/xudaniel/CodexBar)** | A macOS menu bar app for AI usage and limits (fork of [steipete/CodexBar](https://github.com/steipete/CodexBar)). |
@@ -64,4 +64,4 @@ My product career includes leadership work at **IBM**, **Tencent** and **Electio
 
 Start with a real user problem, then turn strategy into working products. Keep users in control of their information. Prefer explainable logic and honest limitations over false precision, and pair fast execution with documentation, testing and clear boundaries.
 
-**Building something at the intersection of technology and product? Email [xu.daniel@ibm.com](mailto:xu.daniel@ibm.com) or [connect on LinkedIn](https://www.linkedin.com/in/danielxuvision/).**
+**Building something at the intersection of technology and product? [Connect on LinkedIn](https://www.linkedin.com/in/danielxuvision/).**
