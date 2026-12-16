@@ -8,7 +8,14 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Daniel_Xu-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielxuvision/)
 
-> **Personal account — views are my own.** The projects on this profile are personal research, created in my individual capacity. They are not affiliated with, sponsored, reviewed or endorsed by IBM or any IBM competitor, use no internal or confidential company information, and nothing here is investment advice. See the full [Disclaimer](DISCLAIMER.md).
+> **Personal account. Views are my own.** I run this account and the projects featured here in my individual capacity. They are not managed, sponsored, reviewed or endorsed by IBM or any IBM competitor.
+>
+> - **Not an official IBM source.** Nothing here is an IBM product, service, documentation, support or roadmap. For those, use IBM's official channels.
+> - **No internal or client information.** The projects featured here rely on public information and openly licensed code. They use no IBM confidential information and no client data.
+> - **Use at your own risk.** The software is provided as is, without warranty, and IBM has not reviewed its security. Do your own review before using it with real systems or data.
+> - **Keep sensitive data out.** Please don't post confidential, client or personal information in issues or pull requests. To report a security problem, message me privately on [LinkedIn](https://www.linkedin.com/in/danielxuvision/).
+>
+> Nothing here is investment advice. See the full [Disclaimer](DISCLAIMER.md).
 
 ## 🎬 Try three things I build
 
