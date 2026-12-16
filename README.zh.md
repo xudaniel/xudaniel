@@ -64,4 +64,4 @@
 
 从真实的用户问题出发，把战略变成能用的产品。让用户掌握自己信息的控制权。坚持可解释的逻辑，如实说明局限，在快速执行的同时做好文档、测试和边界定义。
 
-**如果你正在科技、产品与资本的交汇处做事，欢迎发邮件到 [xu.daniel@ibm.com](mailto:xu.daniel@ibm.com) 或[通过 LinkedIn 联系我](https://www.linkedin.com/in/danielxuvision/)。**
+**如果你正在科技与产品的交汇处做事，欢迎发邮件到 [xu.daniel@ibm.com](mailto:xu.daniel@ibm.com) 或[通过 LinkedIn 联系我](https://www.linkedin.com/in/danielxuvision/)。**

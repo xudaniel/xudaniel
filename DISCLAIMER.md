@@ -9,7 +9,7 @@
 3. **Personal views.** All content reflects my personal views only, and not those of any current or former employer.
 4. **No internal information.** The personal projects featured here were created without using any internal, confidential or proprietary information of IBM or of any other company. They rely only on publicly available information and openly licensed code.
 5. **Contributions elsewhere.** Contributions I make to repositories owned by other people or organizations follow those projects' own terms and are not covered by this notice.
-6. **Not investment advice.** References to investment roles and firms are biographical. Nothing here is investment, financial, legal or tax advice, or an offer or solicitation to buy or sell any security or fund interest.
+6. **Not investment advice.** Nothing here is investment, financial, legal or tax advice, or an offer or solicitation to buy or sell any security or fund interest.
 7. **Trademarks.** IBM, webMethods, CPLEX, GoRules and other names are trademarks of their respective owners and are used only to identify the relevant companies and products. No endorsement is implied.
 8. **No warranty.** Each repository is provided under its own license and disclaimer, without warranty unless its license says otherwise.
 9. **Language.** This notice is provided in English and Chinese. If the two versions differ, the English version prevails.
@@ -21,7 +21,7 @@
 3. **个人观点。** 所有内容仅代表我的个人观点，不代表任何现任或前任雇主的观点。
 4. **未使用内部资料。** 本主页展示的个人项目在创作中未使用 IBM 或任何其他公司的内部、保密或专有资料，仅基于公开信息和开源许可的代码。
 5. **其他项目中的贡献。** 我向他人或其他组织所拥有的仓库提交的贡献，适用这些项目各自的条款，不在本声明范围内。
-6. **不构成投资建议。** 提及投资相关的职位和机构仅为个人经历介绍。本主页任何内容均不构成投资、财务、法律或税务建议，也不构成买卖任何证券或基金份额的要约或邀约。
+6. **不构成投资建议。** 本主页任何内容均不构成投资、财务、法律或税务建议，也不构成买卖任何证券或基金份额的要约或邀约。
 7. **商标。** IBM、webMethods、CPLEX、GoRules 等名称为其各自所有者的商标，仅用于指明相关公司和产品，不暗示任何认可。
 8. **不提供担保。** 每个仓库适用其各自的许可证和声明；除许可证另有规定外，不提供任何担保。
 9. **语言。** 本声明以中英文提供，两种版本如有不一致，以英文版为准。
