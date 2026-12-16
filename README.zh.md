@@ -6,7 +6,7 @@
 
 **IBM webMethods BPM 产品负责人（Product Lead）** · 多伦多。同时作为产品经理之一，负责业务规则（business rules）和 IBM Cloud Pak for Business Automation（CP4BA）。开发优先在本地运行的工具与双语产品，注重透明规则和隐私边界。
 
-邮箱 [xu.daniel@ibm.com](mailto:xu.daniel@ibm.com) · [LinkedIn](https://www.linkedin.com/in/danielxuvision/) · [New Vision Investment · sz-newvision.com](https://sz-newvision.com)
+邮箱 [xu.daniel@ibm.com](mailto:xu.daniel@ibm.com) · [LinkedIn](https://www.linkedin.com/in/danielxuvision/)
 
 > **个人账号，仅代表个人观点。** 本主页的项目是我以个人身份进行的研究，与 IBM 及 IBM 的任何竞争对手均无隶属关系，未经其赞助、审阅或认可，未使用任何公司的内部或保密资料；本主页任何内容均不构成投资建议。完整声明见[免责声明](DISCLAIMER.md#中文)。
 
@@ -54,13 +54,11 @@
 - 可信赖的 AI，以及企业工作流、自动化与决策系统
 - 优先本地运行、保护隐私的双语软件
 - 产品战略、用户体验与数字化转型
-- 科技投资与长期创业实践
+- 长期创业实践
 
 ## 背景经历
 
 我的产品职业经历包括在 **IBM**、**腾讯** 和 **Elections Ontario（安大略省选举事务机构）** 承担产品领导工作。共同主线是将复杂的技术能力转化为清晰的产品方向、易用的体验和可衡量的商业价值。
-
-我的投资经历包括 **Amber Equities** 和 **[Pinetree Capital](https://www.pinetreecapital.com/)**。我也担任 **[New Billionaires Capital](https://nbclub.ca/)** 与 **[New Vision Investment](https://www.linkedin.com/company/new-vision-investment)** 的普通合伙人，并以有限合伙人身份参与多家美国科技基金。
 
 ## 工作方式
 
